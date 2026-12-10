@@ -7,7 +7,7 @@
         "release": {
           "style": "success",
           "icon": "🌿",
-          "text": "The \"Sapling\" 0.1.0-beta release is out now! What will you create?",
+          "text": "hREA happ-0.5.0-beta.1 is out: Holochain 0.7 and the ValueFlows 1.0 surface. What will you create?",
           "actions": [
             {
               "text": "Learn",
@@ -16,7 +16,7 @@
             },
             {
               "text": "Download",
-              "href": "https://github.com/h-REA/hREA/releases/tag/happ-0.1.0-beta",
+              "href": "https://github.com/h-REA/hREA/releases/tag/happ-0.5.0-beta.1",
               "external": true
             },
             {
@@ -44,7 +44,7 @@
           "icon": "⚠️",
           "text": "Scheduled maintenance window: Sunday 3-5 PM UTC. Some services may be temporarily unavailable.",
           "actions": [
-            { "text": "Details", "href": "/maintenance", "external": false }
+            { "text": "Details", "href": "https://discord.gg/um4UsxdFDk", "external": true }
           ]
         },
         "community": {
@@ -83,7 +83,6 @@
       { "href": "/#how-it-works", "text": "How it works" },
       { "href": "/#who-is-hrea-for", "text": "Who is hREA for" },
       { "href": "/#roadmap", "text": "Roadmap" },
-      { "href": "/#fund", "text": "Fund" },
       { "href": "/#get-involved", "text": "Get involved" }
     ],
     "social": [
@@ -110,7 +109,7 @@
       "rea_text": "Resource-Event-Agent",
       "rea_url": "https://en.wikipedia.org/wiki/Resources%2C_Events%2C_Agents",
       "valueflows_text": "Valueflows",
-      "valueflows_url": "http://valueflo.ws/",
+      "valueflows_url": "https://www.valueflo.ws/",
       "main_description": "specification. It enables a transparent and trusted account of resource and information flows between decentralized and independent agents, across and within ecosystems."
     },
     "buttons": {
@@ -209,13 +208,7 @@
           "period": "May 2022 - September 2022",
           "items": [
             {
-              "text": "Led by Sprillow, hREA reached a fully usable API (v0.1.0-beta).",
-              "link": [
-                {
-                  "text": "Sprillow",
-                  "url": "https://sprillow.com"
-                }
-              ]
+              "text": "Led by Sprillow, hREA reached a fully usable API (v0.1.0-beta)."
             },
             {
               "text": "Launched accompanying documentation at docs.hrea.io.",
@@ -245,7 +238,7 @@
                 }]
             },
             {
-              "text": "Based on user and developer feedback, hREA continued to be enhanced, including..."
+              "text": "Based on user and developer feedback, hREA continued to be enhanced, with releases following Holochain 0.1 (happ-0.1.x, 2023), Holochain 0.2 (happ-0.2.0-beta, November 2023) and Holochain 0.4 (happ-0.3.0-beta to happ-0.3.3-beta, 2025)."
             },
             { "text": "Full rewrite for performance, integration with Moss." }
           ]
@@ -264,6 +257,72 @@
                 {
                   "text": "Holochain Foundation",
                   "url": "https://www.holochain.org/foundation/"
+                }
+              ]
+            },
+            {
+              "text": "happ-0.3.4-beta (December 2025) moved hREA to Holochain 0.6.",
+              "link": [
+                {
+                  "text": "happ-0.3.4-beta",
+                  "url": "https://github.com/h-REA/hREA/releases/tag/happ-0.3.4-beta"
+                }
+              ]
+            },
+            {
+              "text": "happ-0.4.0-beta (July 2026) brought ValueFlows 1.0 compliance on Holochain 0.6.1.",
+              "link": [
+                {
+                  "text": "happ-0.4.0-beta",
+                  "url": "https://github.com/h-REA/hREA/releases/tag/happ-0.4.0-beta"
+                }
+              ]
+            },
+            {
+              "text": "happ-0.5.0-beta.1 (September 2026) runs on Holochain 0.7 and enforces the ValueFlows 1.0 integrity rules.",
+              "link": [
+                {
+                  "text": "happ-0.5.0-beta.1",
+                  "url": "https://github.com/h-REA/hREA/releases/tag/happ-0.5.0-beta.1"
+                }
+              ]
+            },
+            {
+              "text": "The GraphQL adapter is published on npm as @valueflows/vf-graphql-holochain, versioned with the Holochain line it targets.",
+              "link": [
+                {
+                  "text": "@valueflows/vf-graphql-holochain",
+                  "url": "https://www.npmjs.com/package/@valueflows/vf-graphql-holochain"
+                }
+              ]
+            },
+            {
+              "text": "Next: happ-0.5.0-beta.2 for Holochain 0.7.2, as proposed in the release plan.",
+              "link": [
+                {
+                  "text": "release plan",
+                  "url": "https://github.com/h-REA/hREA/issues/427"
+                }
+              ]
+            },
+            {
+              "text": "Applications building on hREA include Requests and Offers, Nondominium and Carbon Farm Network.",
+              "link": [
+                {
+                  "text": "Applications building on hREA",
+                  "url": "https://github.com/h-REA/ecosystem/wiki/Who-is-building-on-hREA"
+                },
+                {
+                  "text": "Requests and Offers",
+                  "url": "https://github.com/happenings-community/requests-and-offers"
+                },
+                {
+                  "text": "Nondominium",
+                  "url": "https://github.com/Sensorica/nondominium"
+                },
+                {
+                  "text": "Carbon Farm Network",
+                  "url": "https://github.com/Carbon-Farm-Network/app-carbon-farm-network"
                 }
               ]
             },
@@ -310,7 +369,7 @@
           },
           {
             "name": "Eric Meller",
-            "url": "https://twitter.com/EricMeller"
+            "url": "https://x.com/EricMeller"
           },
           {
             "name": "Thomas Miller",
@@ -331,7 +390,7 @@
         "items": [
           {
             "name": "Matthew Schutte",
-            "url": "https://twitter.com/matthewjosef"
+            "url": "https://x.com/matthewjosef"
           },
           {
             "name": "The Geek Gene",
@@ -342,7 +401,7 @@
     },
     "legal": {
       "text": "hREA is an open source project licensed under an Apache 2.0 license.",
-      "license_url": "http://www.apache.org/licenses/LICENSE-2.0"
+      "license_url": "https://www.apache.org/licenses/LICENSE-2.0"
     },
     "social": [
       { "text": "Discord", "url": "https://discord.gg/um4UsxdFDk" },
@@ -351,8 +410,7 @@
     ],
     "credits": {
       "design": {
-        "text": "Landing page visual identity & build by Sprillow",
-        "url": "https://sprillow.com"
+        "text": "Landing page visual identity & build by Sprillow"
       },
       "logo": {
         "text": "Logo by Pablo Somonte Ruano",

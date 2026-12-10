@@ -130,7 +130,7 @@ export interface SiteContent {
     };
     social: Array<{ text: string; url: string }>;
     credits: {
-      design: { text: string; url: string };
+      design: { text: string; url?: string };
       logo: { text: string; url: string };
     };
   };

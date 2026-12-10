@@ -81,9 +81,13 @@ const Footer: React.FC<FooterProps> = ({}) => {
 
       <div className="footer-row third">
         <p>
-          <a href={content.footer.credits.design.url} target="_blank">
-            {content.footer.credits.design.text}
-          </a>
+          {content.footer.credits.design.url ? (
+            <a href={content.footer.credits.design.url} target="_blank">
+              {content.footer.credits.design.text}
+            </a>
+          ) : (
+            content.footer.credits.design.text
+          )}
           .{" "}
           <a href={content.footer.credits.logo.url} target="_blank">
             {content.footer.credits.logo.text}
