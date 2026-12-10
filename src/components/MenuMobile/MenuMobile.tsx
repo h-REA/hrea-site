@@ -70,11 +70,6 @@ const MenuMobile: React.FC<MenuMobileProps> = ({ isOpen, closeMenu }) => {
                   </a>
                 </li>
                 <li>
-                  <a href="/#fund" onClick={onClickA}>
-                    Fund
-                  </a>
-                </li>
-                <li>
                   <a href="/#get-involved" onClick={onClickA}>
                     Get involved
                   </a>

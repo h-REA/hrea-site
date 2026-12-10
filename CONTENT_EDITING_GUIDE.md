@@ -97,10 +97,12 @@ The announcement system now supports multiple pre-configured announcement types 
         { "text": "Simple text item" },
         {
           "text": "Item with a link to a website.",
-          "link": {
-            "text": "website",
-            "url": "https://example.com"
-          }
+          "link": [
+            {
+              "text": "website",
+              "url": "https://example.com"
+            }
+          ]
         }
       ]
     }
@@ -124,6 +126,18 @@ The announcement system now supports multiple pre-configured announcement types 
 }
 ```
 
+Each entry in `link` turns the first occurrence of its `text` inside the item's `text` into a link, so an item can carry several links. Leave `link` out for plain text.
+
+#### Footer Credits
+The design credit's `url` is optional: without it the credit renders as plain text.
+
+```json
+"credits": {
+  "design": { "text": "Landing page visual identity & build by Sprillow" },
+  "logo": { "text": "Logo by Pablo Somonte Ruano", "url": "https://frugal.systems" }
+}
+```
+
 ## What You Can Edit
 
 ### ✅ Safe to Edit
@@ -134,7 +148,7 @@ The announcement system now supports multiple pre-configured announcement types 
 - Sponsor information
 - Roadmap phases and timelines
 - Button text
-- Navigation menu items
+- Navigation menu items (desktop header; the mobile menu is still hardcoded in `src/components/MenuMobile/MenuMobile.tsx`, so change both)
 - Show/hide toggles (like `"enabled": true/false` for announcement bar)
 
 ### ❌ Don't Change
